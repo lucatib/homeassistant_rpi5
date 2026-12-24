@@ -4,6 +4,8 @@ A 3D-printed case for a **7" touch display with a Raspberry Pi 5 mounted behind 
 The model is built in Autodesk Fusion around a **3D scan of the real hardware**, so every opening lines up with the actual connectors.
 Printed in **white PETG**.
 
+Project page: [qbtapp.com/rpi5-case](https://qbtapp.com/rpi5-case/)
+
 ## What is in the case
 - **Display:** Elecrow 7" HDMI Display-H, 1024×600, USB touch, with two built-in speakers. The module is 164.9 × 102 mm.
 - **Computer:** Raspberry Pi 5 with an Armor Lite V5 fan heatsink, behind the display.
